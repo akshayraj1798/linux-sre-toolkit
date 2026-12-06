@@ -1,3 +1,5 @@
+[![ShellCheck](https://github.com/akshayraj1798/linux-sre-toolkit/actions/workflows/shellcheck.yml/badge.svg)](https://github.com/akshayraj1798/linux-sre-toolkit/actions/workflows/shellcheck.yml)
+
 # Linux SRE Operations Toolkit
 
 A collection of clean, idempotent, ShellCheck-validated Bash scripts built for day-to-day Linux administration, incident triage, and proactive maintenance across RHEL and enterprise Linux fleets.
